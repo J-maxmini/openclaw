@@ -1,4 +1,5 @@
 # 🦞 OpenClaw — Personal AI Assistant
+> 一个运行在本地设备上的开源个人 AI 助手
 
 <p align="center">
     <picture>
